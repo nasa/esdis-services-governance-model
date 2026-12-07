@@ -1,45 +1,5 @@
 [
   {
-    "objectID": "definitions.html",
-    "href": "definitions.html",
-    "title": "Definitions",
-    "section": "",
-    "text": "Term\nDefinition\n\n\n\n\nDAAC\nDistributed Active Archive Center\n\n\nData Provider\nPerson responsible for getting data into the services\n\n\nEED-3\nEOSDIS Evolution and Development-3\n\n\nEOSDIS\nEarth Observing System Data and Information System\n\n\nESDIS Project\nEarth Science Data and Information System Project\n\n\nESDS\nEarth Science Data System\n\n\nSAFe\nScaled Agile Framework\n\n\nService Curator\nPerson developing and maintaining a service\n\n\nSIT\nSystem Integration Testing\n\n\nTRT\nTransformation Train\n\n\nUAT\nUser Acceptance Testing",
-    "crumbs": [
-      "Definitions"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Cloud Data Services Governance Model",
-    "section": "",
-    "text": "This Governance Model provides community development guidance for NASA Earthdata Cloud Data Services with the goals of:\n\nEstablishing roles and responsibilities for contributions to cloud services.\nIdentifying key communication flows, as well as information on documentation, testing, and deployment paradigms.\nOutlining high-level process expectations for contributions.\nProviding example process flows and ownership scenarios for cloud service contributions.\n\nFor the purposes of this document, we define and scope our community to the teams within the NASA DAACs and EED-3 contract supporting the data, services, and applications managed under NASA ESDIS. See our Definitions section for more information.\nOur core values and best practices are modelled from the ESDS Community Development Best Practices Guide, with inspiration from many other successful open source communities (see Resources). Our goals and process guidelines are also inspired by the EOSDIS General Open Source Software Collaboration and Contribution Process guide.",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#overview",
-    "href": "index.html#overview",
-    "title": "Cloud Data Services Governance Model",
-    "section": "",
-    "text": "This Governance Model provides community development guidance for NASA Earthdata Cloud Data Services with the goals of:\n\nEstablishing roles and responsibilities for contributions to cloud services.\nIdentifying key communication flows, as well as information on documentation, testing, and deployment paradigms.\nOutlining high-level process expectations for contributions.\nProviding example process flows and ownership scenarios for cloud service contributions.\n\nFor the purposes of this document, we define and scope our community to the teams within the NASA DAACs and EED-3 contract supporting the data, services, and applications managed under NASA ESDIS. See our Definitions section for more information.\nOur core values and best practices are modelled from the ESDS Community Development Best Practices Guide, with inspiration from many other successful open source communities (see Resources). Our goals and process guidelines are also inspired by the EOSDIS General Open Source Software Collaboration and Contribution Process guide.",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#values",
-    "href": "index.html#values",
-    "title": "Cloud Data Services Governance Model",
-    "section": "Values",
-    "text": "Values\nThe development community for Earthdata Cloud Services was built around the core principle of “sharing is caring.” The NASA Earthdata Cloud provides us with an opportunity to not only make it easier for scientists to retrieve the data they need, but also to reduce barriers for code reuse and sharing of domain knowledge. We also embrace agility, and accept that it’s okay not knowing all the answers today as long as we work together to identify challenges and develop solutions. We share the same values as the ESDS Community Development Best Practices Guide and NASA’s Open Source Science Initiative. For more details please visit those pages.\nAdditionally, we recognize that a successful project hinges on open, collaborative communication in order to foster trust across our community. We additionally uphold these principles in all aspects of our work:\n\nMake Everyone Feel Welcome\nBe Responsive\nGive More Than You Take",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
     "objectID": "contributing.html",
     "href": "contributing.html",
     "title": "Contributing",
@@ -77,142 +37,6 @@
     "text": "Local Development\n\nInstall Quarto\nInstall Quarto by downloading the installer for your platform from quarto.org/docs/get-started, or via a package manager:\n\nmacOS (Homebrew): brew install --cask quarto\nLinux: Download the .deb or .rpm package from the Quarto website\nWindows: Download the .msi installer from the Quarto website\n\nVerify the installation with quarto check.\n\n\nRun quarto commands\nTo preview the site locally:\nquarto preview\nThis runs quarto preview, which serves the site and reloads on changes.",
     "crumbs": [
       "Contributing"
-    ]
-  },
-  {
-    "objectID": "scenario-service-interruption.html",
-    "href": "scenario-service-interruption.html",
-    "title": "Scenario: Service experiences an interruption",
-    "section": "",
-    "text": "An interruption could be either scheduled, for example due to scheduled maintenance or redeployment of an application, or it could be unscheduled, when an unexpected issue arises in either the application or an upstream component. Scheduled interruptions should be kept to a minimum (both in frequency and duration), and our infrastructure should be designed to prevent the need for such interruptions where possible. While the workflow is unique for a scheduled versus unscheduled interruption, there is a similar emphasis on the need for pre and post interruption communication, along with testing and validation.",
-    "crumbs": [
-      "Ownership Scenarios",
-      "Service Interruption"
-    ]
-  },
-  {
-    "objectID": "scenario-service-interruption.html#what-is-an-interruption",
-    "href": "scenario-service-interruption.html#what-is-an-interruption",
-    "title": "Scenario: Service experiences an interruption",
-    "section": "",
-    "text": "An interruption could be either scheduled, for example due to scheduled maintenance or redeployment of an application, or it could be unscheduled, when an unexpected issue arises in either the application or an upstream component. Scheduled interruptions should be kept to a minimum (both in frequency and duration), and our infrastructure should be designed to prevent the need for such interruptions where possible. While the workflow is unique for a scheduled versus unscheduled interruption, there is a similar emphasis on the need for pre and post interruption communication, along with testing and validation.",
-    "crumbs": [
-      "Ownership Scenarios",
-      "Service Interruption"
-    ]
-  },
-  {
-    "objectID": "scenario-service-interruption.html#unscheduled-interruptions",
-    "href": "scenario-service-interruption.html#unscheduled-interruptions",
-    "title": "Scenario: Service experiences an interruption",
-    "section": "Unscheduled interruptions",
-    "text": "Unscheduled interruptions\nWhere possible service development should embrace the basic Agile quality practice of shifting learning left (https://scaledagileframework.com/built-in-quality/). While unexpected interruptions or bugs will occur, their impact can be mitigated by rigorous testing prior to, during and after deployment, along with health checks and metric gathering. The desired outcome is to identify and mitigate unscheduled interruptions as soon as possible, preferably before end-users encounter them.\n\nDiscovering an unscheduled interruption:\nThe following mechanisms for discovery of an unscheduled service interruption are loosely ordered from the earliest point at which an issue arises:\n\nHealth checks in UAT and production environments. (E.g., CloudWatch and/or Cloud Metrics. Potentially also configured to report to the Status Application; see onboarding documentation).\nData provider testing (in UAT and production).\nInternal Slack messages from other EOSDIS teams. Each service should provide clear guidance to these teams to know where they can reach out for help.\nUser reported issue via:\n\nEarthdata Forum\nGitHub issues\nEarthdata support email (support@earthdata.nasa.gov)\n\n\n\n\nWorkflow\n\n\n\n\n\n\nFigure 1: Unscheduled service interruption workflow",
-    "crumbs": [
-      "Ownership Scenarios",
-      "Service Interruption"
-    ]
-  },
-  {
-    "objectID": "scenario-product-onboarding.html",
-    "href": "scenario-product-onboarding.html",
-    "title": "Scenario: Data product onboarded to service",
-    "section": "",
-    "text": "The following workflow diagram is adopted from the Harmony dataset onboarding model, in this case more generalized across Earthdata cloud data services and broadened to include data provider prioritization and SAFe feature development process.\n\nWorkflow\n\n\n\n\n\n\nFigure 1: Dataset service support prioritization and onboarding workflow",
-    "crumbs": [
-      "Ownership Scenarios",
-      "Product Onboarding"
-    ]
-  },
-  {
-    "objectID": "scenario-new-feature.html",
-    "href": "scenario-new-feature.html",
-    "title": "Scenario: New feature is developed",
-    "section": "",
-    "text": "The Harmony service development workflow includes unique interactions between the Harmony Core and Harmony backend service development teams (see ?@fig-harmony-service). As such, both a generalized and Harmony-specific feature workflow are illustrated below.\n\nPublishing and releasing a new version of a service:\nData providers, service curators, and train leadership need to be able to easily understand the features (tickets) contained in each release of a service. To achieve this:\n\nPlease include commit history in the GitHub release notes. For an example on release note generation, please see this script.\nWhen announcing a release of a published service version to a Harmony environment in the harmony-service-providers Slack channel, please either include the exact release notes from GitHub and/or include a link to the GitHub release page.\nOn each Jira ticket adding, removing or changing a feature in a service, please indicate the service version that those changes are included in via a comment or other mechanism.\n\n\n\nDeployment Cycle:\n\nSIT - should receive all new published artifacts in order to allow service maintainers to test the new version of the service.\nUAT - artifacts will be promoted to UAT on successful SIT testing.\nProduction - artifacts to be promoted to production following successful stakeholder testing in UAT or 2 weeks, whichever is sooner. Exception: failed tests in UAT blocks promotion to production.\n\n\n\nWorkflow:\n\n\n\n\n\n\nFigure 1: General feature development workflow for Earthdata Cloud data services",
-    "crumbs": [
-      "Ownership Scenarios",
-      "New Service Feature"
-    ]
-  },
-  {
-    "objectID": "scenario-bug.html",
-    "href": "scenario-bug.html",
-    "title": "Scenario: Bug is introduced to a service",
-    "section": "",
-    "text": "Workflow\n\n\n\n\n\n\nFigure 1: Service bug identification to resolution workflow",
-    "crumbs": [
-      "Ownership Scenarios",
-      "Service Bug"
-    ]
-  },
-  {
-    "objectID": "development.html",
-    "href": "development.html",
-    "title": "Development and Maintenance",
-    "section": "",
-    "text": "Maintaining a service includes tasks such as:\n\nSoftware development of features prioritized through the SAFe Transformation Train and the WSJF process.\nBug fixes.\nVulnerability monitoring and remediation.\nUnit test coverage.\nRegression test coverage (per the scope determined in the “Overall Roles and Responsibilities” section).\nDocumentation.",
-    "crumbs": [
-      "Development"
-    ]
-  },
-  {
-    "objectID": "communication.html",
-    "href": "communication.html",
-    "title": "Communication Best Practices",
-    "section": "",
-    "text": "Primary usage:\n\nGeneral questions or discussion topics.\nInformal communication of an issue prior to or after Jira submission (e.g. asking about known issues, reporting failures or errors, or confirming service functionality).\n\nNotes:\n\nSome teams including Harmony may have dedicated office hours to streamline support outside of slack communication.\nFirst consider posting general questions or discussion topics in applicable service channels to ensure broad audience/awareness, as opposed to private slack or email.\nSlack is not to be used solely for bug or error reporting! Ensure follow-up ticket(s) have been entered in Jira.",
-    "crumbs": [
-      "Communication"
-    ]
-  },
-  {
-    "objectID": "communication.html#slack",
-    "href": "communication.html#slack",
-    "title": "Communication Best Practices",
-    "section": "",
-    "text": "Primary usage:\n\nGeneral questions or discussion topics.\nInformal communication of an issue prior to or after Jira submission (e.g. asking about known issues, reporting failures or errors, or confirming service functionality).\n\nNotes:\n\nSome teams including Harmony may have dedicated office hours to streamline support outside of slack communication.\nFirst consider posting general questions or discussion topics in applicable service channels to ensure broad audience/awareness, as opposed to private slack or email.\nSlack is not to be used solely for bug or error reporting! Ensure follow-up ticket(s) have been entered in Jira.",
-    "crumbs": [
-      "Communication"
-    ]
-  },
-  {
-    "objectID": "communication.html#email",
-    "href": "communication.html#email",
-    "title": "Communication Best Practices",
-    "section": "Email",
-    "text": "Email\nPrimary usage:\n\nGenerally more targeted, detailed, less urgent topics.\nCan also be used for feedback, questions, or feature requests.",
-    "crumbs": [
-      "Communication"
-    ]
-  },
-  {
-    "objectID": "communication.html#jira",
-    "href": "communication.html#jira",
-    "title": "Communication Best Practices",
-    "section": "Jira",
-    "text": "Jira\nPrimary usage:\n\nBug reporting\nFeature requests",
-    "crumbs": [
-      "Communication"
-    ]
-  },
-  {
-    "objectID": "communication.html#github",
-    "href": "communication.html#github",
-    "title": "Communication Best Practices",
-    "section": "GitHub",
-    "text": "GitHub\nPrimary usage:\n\nIssue submission\nPull requests\nPublication of service versions\n\nNotes:\n\nMost cloud services teams have no direct connection between their GitHub repos and Jira projects. For those teams, ensure that Issues are manually recreated in Jira.",
-    "crumbs": [
-      "Communication"
-    ]
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "Additional Open Source Community Development Guides:\n\nModern Scientific Data Governance Framework\nrOpenSci\nNOAA FIMS Developer Guide\nxarray Contributing Guide\nPangeo Forge Development Guide\nOpenscapes Champions Program presentation on Open Communities",
-    "crumbs": [
-      "Resources"
     ]
   },
   {
@@ -287,6 +111,201 @@
     ]
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cloud Data Services Governance Model",
+    "section": "",
+    "text": "This Governance Model provides community development guidance for NASA Earthdata Cloud Data Services with the goals of:\n\nEstablishing roles and responsibilities for contributions to cloud services.\nIdentifying key communication flows, as well as information on documentation, testing, and deployment paradigms.\nOutlining high-level process expectations for contributions.\nProviding example process flows and ownership scenarios for cloud service contributions.\n\nFor the purposes of this document, we define and scope our community to the teams within the NASA DAACs and EED-3 contract supporting the data, services, and applications managed under NASA ESDIS. See our Definitions section for more information.\nOur core values and best practices are modelled from the ESDS Community Development Best Practices Guide, with inspiration from many other successful open source communities (see Resources). Our goals and process guidelines are also inspired by the EOSDIS General Open Source Software Collaboration and Contribution Process guide.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#overview",
+    "href": "index.html#overview",
+    "title": "Cloud Data Services Governance Model",
+    "section": "",
+    "text": "This Governance Model provides community development guidance for NASA Earthdata Cloud Data Services with the goals of:\n\nEstablishing roles and responsibilities for contributions to cloud services.\nIdentifying key communication flows, as well as information on documentation, testing, and deployment paradigms.\nOutlining high-level process expectations for contributions.\nProviding example process flows and ownership scenarios for cloud service contributions.\n\nFor the purposes of this document, we define and scope our community to the teams within the NASA DAACs and EED-3 contract supporting the data, services, and applications managed under NASA ESDIS. See our Definitions section for more information.\nOur core values and best practices are modelled from the ESDS Community Development Best Practices Guide, with inspiration from many other successful open source communities (see Resources). Our goals and process guidelines are also inspired by the EOSDIS General Open Source Software Collaboration and Contribution Process guide.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#values",
+    "href": "index.html#values",
+    "title": "Cloud Data Services Governance Model",
+    "section": "Values",
+    "text": "Values\nThe development community for Earthdata Cloud Services was built around the core principle of “sharing is caring.” The NASA Earthdata Cloud provides us with an opportunity to not only make it easier for scientists to retrieve the data they need, but also to reduce barriers for code reuse and sharing of domain knowledge. We also embrace agility, and accept that it’s okay not knowing all the answers today as long as we work together to identify challenges and develop solutions. We share the same values as the ESDS Community Development Best Practices Guide and NASA’s Open Source Science Initiative. For more details please visit those pages.\nAdditionally, we recognize that a successful project hinges on open, collaborative communication in order to foster trust across our community. We additionally uphold these principles in all aspects of our work:\n\nMake Everyone Feel Welcome\nBe Responsive\nGive More Than You Take",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "scenario-product-onboarding.html",
+    "href": "scenario-product-onboarding.html",
+    "title": "Scenario: Data product onboarded to service",
+    "section": "",
+    "text": "The following workflow diagram is adopted from the Harmony dataset onboarding model, in this case more generalized across Earthdata cloud data services and broadened to include data provider prioritization and SAFe feature development process.\n\nWorkflow\n\n\n\n\n\n\nFigure 1: Dataset service support prioritization and onboarding workflow",
+    "crumbs": [
+      "Ownership Scenarios",
+      "Product Onboarding"
+    ]
+  },
+  {
+    "objectID": "scenario-service-interruption.html",
+    "href": "scenario-service-interruption.html",
+    "title": "Scenario: Service experiences an interruption",
+    "section": "",
+    "text": "An interruption could be either scheduled, for example due to scheduled maintenance or redeployment of an application, or it could be unscheduled, when an unexpected issue arises in either the application or an upstream component. Scheduled interruptions should be kept to a minimum (both in frequency and duration), and our infrastructure should be designed to prevent the need for such interruptions where possible. While the workflow is unique for a scheduled versus unscheduled interruption, there is a similar emphasis on the need for pre and post interruption communication, along with testing and validation.",
+    "crumbs": [
+      "Ownership Scenarios",
+      "Service Interruption"
+    ]
+  },
+  {
+    "objectID": "scenario-service-interruption.html#what-is-an-interruption",
+    "href": "scenario-service-interruption.html#what-is-an-interruption",
+    "title": "Scenario: Service experiences an interruption",
+    "section": "",
+    "text": "An interruption could be either scheduled, for example due to scheduled maintenance or redeployment of an application, or it could be unscheduled, when an unexpected issue arises in either the application or an upstream component. Scheduled interruptions should be kept to a minimum (both in frequency and duration), and our infrastructure should be designed to prevent the need for such interruptions where possible. While the workflow is unique for a scheduled versus unscheduled interruption, there is a similar emphasis on the need for pre and post interruption communication, along with testing and validation.",
+    "crumbs": [
+      "Ownership Scenarios",
+      "Service Interruption"
+    ]
+  },
+  {
+    "objectID": "scenario-service-interruption.html#unscheduled-interruptions",
+    "href": "scenario-service-interruption.html#unscheduled-interruptions",
+    "title": "Scenario: Service experiences an interruption",
+    "section": "Unscheduled interruptions",
+    "text": "Unscheduled interruptions\nWhere possible service development should embrace the basic Agile quality practice of shifting learning left (https://scaledagileframework.com/built-in-quality/). While unexpected interruptions or bugs will occur, their impact can be mitigated by rigorous testing prior to, during and after deployment, along with health checks and metric gathering. The desired outcome is to identify and mitigate unscheduled interruptions as soon as possible, preferably before end-users encounter them.\n\nDiscovering an unscheduled interruption:\nThe following mechanisms for discovery of an unscheduled service interruption are loosely ordered from the earliest point at which an issue arises:\n\nHealth checks in UAT and production environments. (E.g., CloudWatch and/or Cloud Metrics. Potentially also configured to report to the Status Application; see onboarding documentation).\nData provider testing (in UAT and production).\nInternal Slack messages from other EOSDIS teams. Each service should provide clear guidance to these teams to know where they can reach out for help.\nUser reported issue via:\n\nEarthdata Forum\nGitHub issues\nEarthdata support email (support@earthdata.nasa.gov)\n\n\n\n\nWorkflow\n\n\n\n\n\n\nFigure 1: Unscheduled service interruption workflow",
+    "crumbs": [
+      "Ownership Scenarios",
+      "Service Interruption"
+    ]
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Additional Open Source Community Development Guides:\n\nModern Scientific Data Governance Framework\nrOpenSci\nNOAA FIMS Developer Guide\nxarray Contributing Guide\nPangeo Forge Development Guide\nOpenscapes Champions Program presentation on Open Communities",
+    "crumbs": [
+      "Resources"
+    ]
+  },
+  {
+    "objectID": "communication.html",
+    "href": "communication.html",
+    "title": "Communication Best Practices",
+    "section": "",
+    "text": "Primary usage:\n\nGeneral questions or discussion topics.\nInformal communication of an issue prior to or after Jira submission (e.g. asking about known issues, reporting failures or errors, or confirming service functionality).\n\nNotes:\n\nSome teams including Harmony may have dedicated office hours to streamline support outside of slack communication.\nFirst consider posting general questions or discussion topics in applicable service channels to ensure broad audience/awareness, as opposed to private slack or email.\nSlack is not to be used solely for bug or error reporting! Ensure follow-up ticket(s) have been entered in Jira.",
+    "crumbs": [
+      "Communication"
+    ]
+  },
+  {
+    "objectID": "communication.html#slack",
+    "href": "communication.html#slack",
+    "title": "Communication Best Practices",
+    "section": "",
+    "text": "Primary usage:\n\nGeneral questions or discussion topics.\nInformal communication of an issue prior to or after Jira submission (e.g. asking about known issues, reporting failures or errors, or confirming service functionality).\n\nNotes:\n\nSome teams including Harmony may have dedicated office hours to streamline support outside of slack communication.\nFirst consider posting general questions or discussion topics in applicable service channels to ensure broad audience/awareness, as opposed to private slack or email.\nSlack is not to be used solely for bug or error reporting! Ensure follow-up ticket(s) have been entered in Jira.",
+    "crumbs": [
+      "Communication"
+    ]
+  },
+  {
+    "objectID": "communication.html#email",
+    "href": "communication.html#email",
+    "title": "Communication Best Practices",
+    "section": "Email",
+    "text": "Email\nPrimary usage:\n\nGenerally more targeted, detailed, less urgent topics.\nCan also be used for feedback, questions, or feature requests.",
+    "crumbs": [
+      "Communication"
+    ]
+  },
+  {
+    "objectID": "communication.html#jira",
+    "href": "communication.html#jira",
+    "title": "Communication Best Practices",
+    "section": "Jira",
+    "text": "Jira\nPrimary usage:\n\nBug reporting\nFeature requests",
+    "crumbs": [
+      "Communication"
+    ]
+  },
+  {
+    "objectID": "communication.html#github",
+    "href": "communication.html#github",
+    "title": "Communication Best Practices",
+    "section": "GitHub",
+    "text": "GitHub\nPrimary usage:\n\nIssue submission\nPull requests\nPublication of service versions\n\nNotes:\n\nMost cloud services teams have no direct connection between their GitHub repos and Jira projects. For those teams, ensure that Issues are manually recreated in Jira.",
+    "crumbs": [
+      "Communication"
+    ]
+  },
+  {
+    "objectID": "definitions.html",
+    "href": "definitions.html",
+    "title": "Definitions",
+    "section": "",
+    "text": "Term\nDefinition\n\n\n\n\nDAAC\nDistributed Active Archive Center\n\n\nData Provider\nPerson responsible for getting data into the services\n\n\nEED-3\nEOSDIS Evolution and Development-3\n\n\nEOSDIS\nEarth Observing System Data and Information System\n\n\nESDIS Project\nEarth Science Data and Information System Project\n\n\nESDS\nEarth Science Data System\n\n\nSAFe\nScaled Agile Framework\n\n\nService Curator\nPerson developing and maintaining a service\n\n\nSIT\nSystem Integration Testing\n\n\nTRT\nTransformation Train\n\n\nUAT\nUser Acceptance Testing",
+    "crumbs": [
+      "Definitions"
+    ]
+  },
+  {
+    "objectID": "scenario-bug.html",
+    "href": "scenario-bug.html",
+    "title": "Scenario: Bug is introduced to a service",
+    "section": "",
+    "text": "Workflow\n\n\n\n\n\n\nFigure 1: Service bug identification to resolution workflow",
+    "crumbs": [
+      "Ownership Scenarios",
+      "Service Bug"
+    ]
+  },
+  {
+    "objectID": "environments.html",
+    "href": "environments.html",
+    "title": "Environment Usage",
+    "section": "",
+    "text": "The primary location for verifying new features and bug fixes as part of the process of completing work captured in Jira tickets.\nPotentially CI/CD pipelines could be configured to deploy new versions of software to SIT automatically, to allow for quicker testing with less manual intervention required.\nOther EOSDIS components, such as CMR or EDL, in SIT will likely experience intermittent issues, as they also test their new features and bug fixes, making SIT a less reliable environment.",
+    "crumbs": [
+      "Environments"
+    ]
+  },
+  {
+    "objectID": "environments.html#system-integration-testing-sit",
+    "href": "environments.html#system-integration-testing-sit",
+    "title": "Environment Usage",
+    "section": "",
+    "text": "The primary location for verifying new features and bug fixes as part of the process of completing work captured in Jira tickets.\nPotentially CI/CD pipelines could be configured to deploy new versions of software to SIT automatically, to allow for quicker testing with less manual intervention required.\nOther EOSDIS components, such as CMR or EDL, in SIT will likely experience intermittent issues, as they also test their new features and bug fixes, making SIT a less reliable environment.",
+    "crumbs": [
+      "Environments"
+    ]
+  },
+  {
+    "objectID": "environments.html#user-acceptance-testing-uat",
+    "href": "environments.html#user-acceptance-testing-uat",
+    "title": "Environment Usage",
+    "section": "User Acceptance Testing (UAT)",
+    "text": "User Acceptance Testing (UAT)\n\nProduction-like environment. UAT ought to be treated as an environment usable by end-users, and stable enough to confidently test production-ready features. Note that while UAT should be a production-like environment, it will not have the same scale or performance expectations, and may not have the same availability.\nThings deployed to UAT should already be tested in SIT, and should be considered a production release candidate for the next deployment cycle.\nOnce a service is verified in UAT by the service provider and stakeholders, efforts should be made by the service provider to continue the deployment cycle into production, rather than letting UAT get significantly ahead of production.\nTesting of services that rely on other EOSDIS components should primarily rely on those components as they are in UAT, on the understanding that other development teams deploy code to UAT with a view to imminent release to production. In addition to testing using other EOSDIS components in UAT, spot-checks can be done against those same components as they are in production.\nAn easy rollback mechanism should exist if testing in UAT determines a service version has issues.",
+    "crumbs": [
+      "Environments"
+    ]
+  },
+  {
+    "objectID": "environments.html#production",
+    "href": "environments.html#production",
+    "title": "Environment Usage",
+    "section": "Production",
+    "text": "Production\n\nThe environment in which end-users will perform scientific analyses.\nAn easy rollback mechanism should exist if testing determines a service version has issues.",
+    "crumbs": [
+      "Environments"
+    ]
+  },
+  {
     "objectID": "project-structure.html",
     "href": "project-structure.html",
     "title": "Project Structure and Architecture",
@@ -314,6 +333,16 @@
     "text": "Cloud Data Services Landscape\n\n\n\n\n\n\nFigure 2: Earthdata Cloud services architecture across programmatic services, clients, and user interfaces. Dashed lines are used to distinguish the crossing over another solid line. Earthdata Login is not indicated here for simplicity. Note: This is incomplete as of 18 March 2024 and will continue to be refined in future iterations.",
     "crumbs": [
       "Project Structure"
+    ]
+  },
+  {
+    "objectID": "development.html",
+    "href": "development.html",
+    "title": "Development and Maintenance",
+    "section": "",
+    "text": "Maintaining a service includes tasks such as:\n\nSoftware development of features prioritized through the SAFe Transformation Train and the WSJF process.\nBug fixes.\nVulnerability monitoring and remediation.\nUnit test coverage.\nRegression test coverage (per the scope determined in the “Overall Roles and Responsibilities” section).\nDocumentation.",
+    "crumbs": [
+      "Development"
     ]
   },
   {
@@ -367,43 +396,14 @@
     ]
   },
   {
-    "objectID": "environments.html",
-    "href": "environments.html",
-    "title": "Environment Usage",
+    "objectID": "scenario-new-feature.html",
+    "href": "scenario-new-feature.html",
+    "title": "Scenario: New feature is developed",
     "section": "",
-    "text": "The primary location for verifying new features and bug fixes as part of the process of completing work captured in Jira tickets.\nPotentially CI/CD pipelines could be configured to deploy new versions of software to SIT automatically, to allow for quicker testing with less manual intervention required.\nOther EOSDIS components, such as CMR or EDL, in SIT will likely experience intermittent issues, as they also test their new features and bug fixes, making SIT a less reliable environment.",
+    "text": "The Harmony service development workflow includes unique interactions between the Harmony Core and Harmony backend service development teams (see ?@fig-harmony-service). As such, both a generalized and Harmony-specific feature workflow are illustrated below.\n\nPublishing and releasing a new version of a service:\nData providers, service curators, and train leadership need to be able to easily understand the features (tickets) contained in each release of a service. To achieve this:\n\nPlease include commit history in the GitHub release notes. For an example on release note generation, please see this script.\nWhen announcing a release of a published service version to a Harmony environment in the harmony-service-providers Slack channel, please either include the exact release notes from GitHub and/or include a link to the GitHub release page.\nOn each Jira ticket adding, removing or changing a feature in a service, please indicate the service version that those changes are included in via a comment or other mechanism.\n\n\n\nDeployment Cycle:\n\nSIT - should receive all new published artifacts in order to allow service maintainers to test the new version of the service.\nUAT - artifacts will be promoted to UAT on successful SIT testing.\nProduction - artifacts to be promoted to production following successful stakeholder testing in UAT or 2 weeks, whichever is sooner. Exception: failed tests in UAT blocks promotion to production.\n\n\n\nWorkflow:\n\n\n\n\n\n\nFigure 1: General feature development workflow for Earthdata Cloud data services",
     "crumbs": [
-      "Environments"
-    ]
-  },
-  {
-    "objectID": "environments.html#system-integration-testing-sit",
-    "href": "environments.html#system-integration-testing-sit",
-    "title": "Environment Usage",
-    "section": "",
-    "text": "The primary location for verifying new features and bug fixes as part of the process of completing work captured in Jira tickets.\nPotentially CI/CD pipelines could be configured to deploy new versions of software to SIT automatically, to allow for quicker testing with less manual intervention required.\nOther EOSDIS components, such as CMR or EDL, in SIT will likely experience intermittent issues, as they also test their new features and bug fixes, making SIT a less reliable environment.",
-    "crumbs": [
-      "Environments"
-    ]
-  },
-  {
-    "objectID": "environments.html#user-acceptance-testing-uat",
-    "href": "environments.html#user-acceptance-testing-uat",
-    "title": "Environment Usage",
-    "section": "User Acceptance Testing (UAT)",
-    "text": "User Acceptance Testing (UAT)\n\nProduction-like environment. UAT ought to be treated as an environment usable by end-users, and stable enough to confidently test production-ready features. Note that while UAT should be a production-like environment, it will not have the same scale or performance expectations, and may not have the same availability.\nThings deployed to UAT should already be tested in SIT, and should be considered a production release candidate for the next deployment cycle.\nOnce a service is verified in UAT by the service provider and stakeholders, efforts should be made by the service provider to continue the deployment cycle into production, rather than letting UAT get significantly ahead of production.\nTesting of services that rely on other EOSDIS components should primarily rely on those components as they are in UAT, on the understanding that other development teams deploy code to UAT with a view to imminent release to production. In addition to testing using other EOSDIS components in UAT, spot-checks can be done against those same components as they are in production.\nAn easy rollback mechanism should exist if testing in UAT determines a service version has issues.",
-    "crumbs": [
-      "Environments"
-    ]
-  },
-  {
-    "objectID": "environments.html#production",
-    "href": "environments.html#production",
-    "title": "Environment Usage",
-    "section": "Production",
-    "text": "Production\n\nThe environment in which end-users will perform scientific analyses.\nAn easy rollback mechanism should exist if testing determines a service version has issues.",
-    "crumbs": [
-      "Environments"
+      "Ownership Scenarios",
+      "New Service Feature"
     ]
   }
 ]
